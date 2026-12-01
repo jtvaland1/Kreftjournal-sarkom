@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "109.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "bdb98235f52381657db30e211d50e998",
+      "MD5-CAM-1.0.1" : "da726d0eb5daa5b36797a5812ba5dba1",
       "PARENT:MD5-CAM-1.0.1" : "6562F732112B8B3F94790E178F4243A5"
     },
     "details" : {
@@ -1492,19 +1492,19 @@
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "CLUSTER",
           "occurrences" : "0..1",
-          "nodeId" : "at0024.1",
+          "nodeId" : "at0024.2",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-clinical_evidence-006.v1",
+          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-clinical_evidence-004.v1",
           "referenceType" : "archetypeOverlay"
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "CLUSTER",
           "occurrences" : "0..1",
-          "nodeId" : "at0024.2",
+          "nodeId" : "at0024.3",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-clinical_evidence-004.v1",
+          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-clinical_evidence-006.v1",
           "referenceType" : "archetypeOverlay"
         } ]
       } ],
@@ -3664,7 +3664,7 @@
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0003.1",
             "text" : "Grunnlag (?)",
-            "comment" : "Settes automatisk til 128462008 - Metastatic malignant neoplasm (disorder) ved registrering av \"Lokasjon\".",
+            "comment" : "441742003 |Evaluation finding (finding)| eller for spesifikt? ",
             "description" : ""
           },
           "at0006.1" : {
@@ -5325,46 +5325,23 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "363680008",
-                    "value" : "Radiographic imaging procedure (procedure)",
-                    "translations" : {
-                      "nb" : "Røntgen"
-                    }
+                    "value" : "Radiographic imaging procedure (procedure)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "113091000",
-                    "value" : "Magnetic resonance imaging (procedure)",
-                    "translations" : {
-                      "nb" : "MR"
-                    }
-                  }, {
-                    "terminologyId" : "SNOMED-CT",
-                    "code" : "77477000",
-                    "value" : "PET"
+                    "value" : "Magnetic resonance imaging (procedure)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "450436003",
-                    "value" : "Positron emission tomography with computed tomography (procedure)",
-                    "translations" : {
-                      "nb" : "PET-CT"
-                    }
-                  }, {
-                    "terminologyId" : "SNOMED-CT",
-                    "code" : "16310003",
-                    "value" : "Ultralyd"
+                    "value" : "Positron emission tomography with computed tomography (procedure)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "423827005",
-                    "value" : "Endoscopy (procedure)",
-                    "translations" : {
-                      "nb" : "Endoskopi"
-                    }
+                    "value" : "Endoscopy (procedure)"
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "74964007",
-                    "value" : "Other (qualifier value)",
-                    "translations" : {
-                      "nb" : "Annet"
-                    }
+                    "value" : "Other (qualifier value)"
                   } ]
                 } ]
               } ],
