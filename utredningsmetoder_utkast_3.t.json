@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "109.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "9d027e67a297d7a4f482ae8932e4e597",
+      "MD5-CAM-1.0.1" : "fc51e1994fb3c8b43f99bde03a8374c9",
       "PARENT:MD5-CAM-1.0.1" : "6562F732112B8B3F94790E178F4243A5"
     },
     "details" : {
@@ -321,19 +321,19 @@
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "OBSERVATION",
           "occurrences" : "0..1",
-          "nodeId" : "at0.15",
+          "nodeId" : "at0.18",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-imaging_exam_result-002.v1",
+          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-laboratory_test_result-002.v1",
           "referenceType" : "archetypeOverlay"
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "OBSERVATION",
           "occurrences" : "0..1",
-          "nodeId" : "at0.17",
+          "nodeId" : "at0.15",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-laboratory_test_result-002.v1",
+          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-imaging_exam_result-002.v1",
           "referenceType" : "archetypeOverlay"
         } ]
       } ],
@@ -454,19 +454,19 @@
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "OBSERVATION",
           "occurrences" : "0..1",
-          "nodeId" : "at0021.3",
+          "nodeId" : "at0021.2",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-imaging_exam_result-001.v1",
+          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-laboratory_test_result-001.v1",
           "referenceType" : "archetypeOverlay"
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "OBSERVATION",
           "occurrences" : "0..1",
-          "nodeId" : "at0021.2",
+          "nodeId" : "at0021.3",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-laboratory_test_result-001.v1",
+          "archetypeRef" : "openEHR-EHR-OBSERVATION.ovl-imaging_exam_result-001.v1",
           "referenceType" : "archetypeOverlay"
         } ]
       } ],
@@ -4903,23 +4903,46 @@
                               "includedExternalTerminologyCodes" : [ {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "363680008",
-                                "value" : "Radiographic imaging procedure (procedure)"
+                                "value" : "Radiographic imaging procedure (procedure)",
+                                "translations" : {
+                                  "nb" : "Røntgen"
+                                }
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "113091000",
-                                "value" : "Magnetic resonance imaging (procedure)"
+                                "value" : "Magnetic resonance imaging (procedure)",
+                                "translations" : {
+                                  "nb" : "MR"
+                                }
+                              }, {
+                                "terminologyId" : "SNOMED-CT",
+                                "code" : "77477000",
+                                "value" : "PET"
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "450436003",
-                                "value" : "Positron emission tomography with computed tomography (procedure)"
+                                "value" : "Positron emission tomography with computed tomography (procedure)",
+                                "translations" : {
+                                  "nb" : "PET-CT"
+                                }
+                              }, {
+                                "terminologyId" : "SNOMED-CT",
+                                "code" : "16310003",
+                                "value" : "Ultralyd"
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "423827005",
-                                "value" : "Endoscopy (procedure)"
+                                "value" : "Endoscopy (procedure)",
+                                "translations" : {
+                                  "nb" : "Endoskopi"
+                                }
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "74964007",
-                                "value" : "Other (qualifier value)"
+                                "value" : "Other (qualifier value)",
+                                "translations" : {
+                                  "nb" : "Annet"
+                                }
                               } ]
                             } ]
                           } ],
@@ -6073,6 +6096,22 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0007.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
           "nodeId" : "at0001.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -6130,22 +6169,6 @@
           "occurrences" : "0..0",
           "nodeId" : "at0008.1",
           "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0007.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
@@ -6357,7 +6380,7 @@
           "at0007.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0007.1",
-            "text" : "Prøvetakingsmetode (kun lov med 0..1)",
+            "text" : "Biopsitype (obs occurance 0..1)",
             "description" : "Prøvetakingsmetoden som er brukt.",
             "comment" : "For eksempel venepunksjon, biopsi eller reseksjon. Koding av prøvetakingsmetoden med en terminologi er foretrukket, når det er mulig. Dersom prøvetakingsmetoden er inkludert i \"Type prøvemateriale\" gjennom bruk av prekoordinerte koder blir dette elementet overflødig."
           },
@@ -6602,23 +6625,46 @@
                               "includedExternalTerminologyCodes" : [ {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "363680008",
-                                "value" : "Radiographic imaging procedure (procedure)"
+                                "value" : "Radiographic imaging procedure (procedure)",
+                                "translations" : {
+                                  "nb" : "Røntgen"
+                                }
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "113091000",
-                                "value" : "Magnetic resonance imaging (procedure)"
+                                "value" : "Magnetic resonance imaging (procedure)",
+                                "translations" : {
+                                  "nb" : "MR"
+                                }
+                              }, {
+                                "terminologyId" : "SNOMED-CT",
+                                "code" : "77477000",
+                                "value" : "PET"
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "450436003",
-                                "value" : "Positron emission tomography with computed tomography (procedure)"
+                                "value" : "Positron emission tomography with computed tomography (procedure)",
+                                "translations" : {
+                                  "nb" : "PET-CT"
+                                }
+                              }, {
+                                "terminologyId" : "SNOMED-CT",
+                                "code" : "16310003",
+                                "value" : "Ultralyd"
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "423827005",
-                                "value" : "Endoscopy (procedure)"
+                                "value" : "Endoscopy (procedure)",
+                                "translations" : {
+                                  "nb" : "Endoskopi"
+                                }
                               }, {
                                 "terminologyId" : "SNOMED-CT",
                                 "code" : "74964007",
-                                "value" : "Other (qualifier value)"
+                                "value" : "Other (qualifier value)",
+                                "translations" : {
+                                  "nb" : "Annet"
+                                }
                               } ]
                             } ]
                           } ],
@@ -7395,6 +7441,22 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0007.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
           "nodeId" : "at0001.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -7452,22 +7514,6 @@
           "occurrences" : "0..0",
           "nodeId" : "at0008.1",
           "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0007.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_COMPLEX_OBJECT",
@@ -7679,7 +7725,7 @@
           "at0007.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0007.1",
-            "text" : "Prøvetakingsmetode (kun lov med 0..1)",
+            "text" : "Biopsitype (obs occurance 0..1)",
             "description" : "Prøvetakingsmetoden som er brukt.",
             "comment" : "For eksempel venepunksjon, biopsi eller reseksjon. Koding av prøvetakingsmetoden med en terminologi er foretrukket, når det er mulig. Dersom prøvetakingsmetoden er inkludert i \"Type prøvemateriale\" gjennom bruk av prekoordinerte koder blir dette elementet overflødig."
           },
