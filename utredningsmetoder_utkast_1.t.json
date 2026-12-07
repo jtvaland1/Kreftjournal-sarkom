@@ -48,7 +48,7 @@
           },
           "codeString" : "nb"
         },
-        "purpose" : "Nøsting av klinisk grunnlag.",
+        "purpose" : "Småtemplat for mer utfyllende registrering av utredningsmetoder i SJK.\n- Overordnet registrering: Utredningsmetoder kan registreres direkte i elementet «Metode» på rotnivå i EVALUATION.problem_diagnosis.v1. Dette gir mulighet for å angi metode uten ytterligere detaljering.\n- Mer detaljert registrering: Ved behov for ytterligere informasjon om de valgte utredningsmetodene, kan dette registreres ved hjelp av CLUSTER.clinical_evidence.v1, som nøstes inn i EVALUATION.problem_diagnosis.v1.\n- I dette templatet er dette eksemplifisert med Biopsi, Operasjonspreparat og Bildediagnostikk. For Bildediagnostikk kan det eksempelvis registreres hvilken modalitet som er benyttet.",
         "keywords" : [ ],
         "originalResourceUri" : { },
         "otherDetails" : { }
