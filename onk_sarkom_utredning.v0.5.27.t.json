@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "109.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "32e7e6a56ecdeec104bdb28f22d9cecd",
+      "MD5-CAM-1.0.1" : "67362e71e4ea9a7833a40b954f7a3f14",
       "PARENT:MD5-CAM-1.0.1" : "6562F732112B8B3F94790E178F4243A5"
     },
     "details" : {
@@ -61695,8 +61695,8 @@
           },
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
-            "code" : "at0022",
-            "text" : "Metode",
+            "code" : "at0022.1",
+            "text" : "Utredningsmetoder",
             "description" : "Angi utredningsmetode for funnet ved å velge en eller flere verdier fra nedtrekkslisten."
           },
           "at0003.1" : {
@@ -70807,7 +70807,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Biopsityper",
             "description" : ""
           }
         },
@@ -71517,7 +71517,7 @@
           "at0001.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0001.1",
-            "text" : "Rekvisisjonsnummer",
+            "text" : "Rekvisisjonsnummer operasjonspreparat",
             "description" : ""
           },
           "at0007.1" : {
@@ -72571,7 +72571,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Modaliteter",
             "description" : ""
           }
         },
@@ -74794,7 +74794,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Biopsityper",
             "description" : ""
           }
         },
@@ -75504,7 +75504,7 @@
           "at0001.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0001.1",
-            "text" : "Rekvisisjonsnummer",
+            "text" : "Rekvisisjonsnummer operasjonspreparat",
             "description" : ""
           },
           "at0007.1" : {
@@ -76558,7 +76558,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Modaliteter",
             "description" : ""
           }
         },
@@ -76915,8 +76915,8 @@
           },
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
-            "code" : "at0022",
-            "text" : "Metode",
+            "code" : "at0022.1",
+            "text" : "Utredningsmetoder",
             "description" : "Angi utredningsmetode for funnet ved å velge en eller flere verdier fra nedtrekkslisten."
           },
           "at0003.1" : {
@@ -78200,7 +78200,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Biopsityper",
             "description" : ""
           }
         },
@@ -78910,7 +78910,7 @@
           "at0001.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0001.1",
-            "text" : "Rekvisisjonsnummer",
+            "text" : "Rekvisisjonsnummer operasjonspreparat",
             "description" : ""
           },
           "at0007.1" : {
@@ -79964,7 +79964,7 @@
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0022.1",
-            "text" : "Metode",
+            "text" : "Modaliteter",
             "description" : ""
           }
         },
@@ -80321,8 +80321,8 @@
           },
           "at0022.1" : {
             "@type" : "ARCHETYPE_TERM",
-            "code" : "at0022",
-            "text" : "Metode",
+            "code" : "at0022.1",
+            "text" : "Utredningsmetoder",
             "description" : "Angi utredningsmetode for funnet ved å velge en eller flere verdier fra nedtrekkslisten."
           },
           "at0003.1" : {
